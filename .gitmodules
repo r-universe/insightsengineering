@@ -37,7 +37,7 @@
 [submodule "goshawk"]
 	path = goshawk
 	url = https://github.com/insightsengineering/goshawk
-	branch = v0.1.19
+	branch = v0.1.20
 [submodule "hermes"]
 	path = hermes
 	url = https://github.com/insightsengineering/hermes
