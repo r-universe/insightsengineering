@@ -97,7 +97,7 @@
 [submodule "teal.goshawk"]
 	path = teal.goshawk
 	url = https://github.com/insightsengineering/teal.goshawk
-	branch = v0.6.1
+	branch = v0.6.2
 [submodule "teal.logger"]
 	path = teal.logger
 	url = https://github.com/pharmaverse/teal.logger
@@ -117,7 +117,7 @@
 [submodule "teal.osprey"]
 	path = teal.osprey
 	url = https://github.com/insightsengineering/teal.osprey
-	branch = v0.5.1
+	branch = v0.5.2
 [submodule "teal.picks"]
 	path = teal.picks
 	url = https://github.com/pharmaverse/teal.picks
